@@ -270,7 +270,7 @@ page layout, and page size.
 
 I highly recommend taking a look at:
 
-* [The Memior class for LaTeX](https://ctan.org/pkg/memoir?lang=en), which has
+* [The Memoir class for LaTeX](https://ctan.org/pkg/memoir?lang=en), which has
   an extensive
   [manual](http://tug.ctan.org/tex-archive/macros/latex/contrib/memoir/memman.pdf).
 * [The MemDesign guide](https://ctan.org/pkg/memdesign), which takes a deeper
